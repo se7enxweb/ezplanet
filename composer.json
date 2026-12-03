@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/ezplanet",
+    "description": "Planet for eZ Publish 4.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/ezplanet",
+    "authors": [
+        {
+            "name": "eab-dev",
+            "homepage": "https://github.com/eab-dev",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/ezplanet/issues",
+        "source": "https://github.com/se7enxweb/ezplanet"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "ezplanet",
+        "exponential-extension-name": "ezplanet",
+        "ezpublish-legacy-extension-name": "ezplanet"
+    }
+}

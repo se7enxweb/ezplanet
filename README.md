@@ -6,3 +6,5 @@ eZPlanet provide a planet system for eZ Publish:
  * Cronjob
  * Clean HTML code with Tidy: using [eZTidy](http://projects.ez.no/eztidy)
  * Support keyword
+
+**Official status:** Officially Approved for Exponential 6.
